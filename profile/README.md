@@ -1,3 +1,3 @@
-# Cognition2Action Lab (C2A Lab)
+# Cognition2Action Team (C2A Team)
 
-We are the embodied intelligence team led by Professor Chen at Xi’an Jiaotong University, focusing on robot manipulation, vision-language-action models (VLAs), and brain–computer interfaces.
+We are the embodied intelligence team led by Professor [Badong Chen](https://gr.xjtu.edu.cn/chenbd/) at Xi’an Jiaotong University, focusing on robot manipulation, vision-language-action models (VLAs), and brain–computer interfaces.
